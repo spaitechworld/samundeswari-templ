@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+/* =========================================
+   Theme Variables
+========================================= */
+
+:root {
+  --background: #fdf8f2;
+  --foreground: #171717;
+}
+
+
+
+/* =========================================
+   Base Styles
+========================================= */
+
+html {
+  scroll-behavior: smooth;
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* Font size remains unchanged */
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease;
+}
+
+/* =========================================
+   Dark Theme Variables
+========================================= */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #f8fafc;
+  }
+}
+
+/* =========================================
+   Manual Dark Mode
+========================================= */
+
+html.dark {
+  --background: #111827;
+  --foreground: #ffffff;
+}
+
+html.dark body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* =========================================
+   Navigation
+========================================= */
+
+html.dark nav {
+  background: linear-gradient(90deg, #450a0a, #7f1d1d);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  transition: 0.3s ease;
+}
+
+/* =========================================
+   Footer
+========================================= */
+
+html.dark footer {
+  background: #1f2937;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* =========================================
+   Sections
+========================================= */
+
+html.dark section {
+  background: #111827;
+}
+
+/* =========================================
+   Cards
+========================================= */
+
+html.dark .bg-white {
+  background: #1f2937;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: 0.3s ease;
+}
+
+/* =========================================
+   Text Colors
+========================================= */
+
+html.dark .text-gray-600,
+html.dark .text-gray-700 {
+  color: #d1d5db;
+}
+
+html.dark .text-gray-800,
+html.dark .text-black {
+  color: #f8fafc;
+}
+
+/* =========================================
+   Buttons
+========================================= */
+
+button {
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   Links
+========================================= */
+
+a {
+  transition: color 0.25s ease;
+}
+
+/* =========================================
+   Images
+========================================= */
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* =========================================
+   Selection
+========================================= */
+
+::selection {
+  background: #dc2626;
+  color: white;
+}

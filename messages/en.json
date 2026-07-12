@@ -1,0 +1,18 @@
+{
+  "navbar": {
+    "title": "Sree Samundeswari Amman Temple",
+    "home": "Home",
+    "about": "About",
+    "history": "History",
+    "deity": "Deity",
+    "pooja": "Pooja",
+    "festivals": "Festivals",
+    "gallery": "Gallery",
+    "donation": "Donation",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Sree Samundeswari Amman Temple",
+    "subtitle": "Elavuvilai, Kanyakumari District"
+  }
+}
